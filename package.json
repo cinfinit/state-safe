@@ -1,0 +1,46 @@
+{
+  "name": "state-safe",
+  "version": "1.0.0",
+  "description": "Lightweight runtime state and object validation with human-friendly errors",
+  "main": "./index.js",
+  "module": "./index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+   "files": [
+    "src",
+    "index.js",
+    "index.cjs"
+  ],
+  "keywords": [
+  "validation",
+  "runtime-validation",
+  "schema-validation",
+  "object-validation",
+  "state-validation",
+  "type-guard",
+  "shape",
+  "schema",
+  "guard",
+  "safe",
+  "verify",
+  "assert",
+  "runtime",
+  "javascript",
+  "node",
+  "esm",
+  "lightweight",
+  "minimal"
+],
+  "author": "cinfinit",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cinfinit/state-safe"
+  },
+  "bugs": {
+    "url": "https://github.com/cinfinit/state-safe/issues"
+  },
+  "homepage": "https://github.com/cinfinit/state-safe#readme"
+}
