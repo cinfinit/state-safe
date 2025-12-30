@@ -1,12 +1,12 @@
-# 🛡️ state-safe
+# 🛡️ state-safe-x
 
-[![NPM version](https://img.shields.io/npm/v/state-safe.svg?style=flat)](https://www.npmjs.com/package/state-safe) [![NPM downloads](https://img.shields.io/npm/dm/state-safe.svg?style=flat)](https://npmjs.org/package/state-safe)
+[![NPM version](https://img.shields.io/npm/v/state-safe-x.svg?style=flat)](https://www.npmjs.com/package/state-safe-x) [![NPM downloads](https://img.shields.io/npm/dm/state-safe-x.svg?style=flat)](https://npmjs.org/package/state-safe-x)
 
 **Lightweight runtime state and object validation with human-friendly errors.**
 
 ---
 
-## Why does `state-safe` exist?
+## Why does `state-safe-x` exist?
 
 Because JavaScript happily lets this happen:
 
@@ -16,7 +16,7 @@ const user = { age: "17" }
 
 …and your app finds out **much later**, usually in production.
 
-`state-safe` exists to answer one simple question:
+`state-safe-x` exists to answer one simple question:
 
 > **“Is this object actually safe to use right now?”**
 
@@ -26,9 +26,9 @@ Not in theory.
 
 ---
 
-## What is `state-safe`?
+## What is `state-safe-x`?
 
-`state-safe` is a tiny library that **guards your objects and state** by validating them against a schema.
+`state-safe-x` is a tiny library that **guards your objects and state** by validating them against a schema.
 
 * ✅ validates runtime data
 * ✅ supports nested objects & arrays
@@ -44,7 +44,7 @@ No magic. No heavy abstractions. Just protection.
 ## Installation
 
 ```bash
-npm install state-safe
+npm install state-safe-x
 ```
 
 ---
@@ -52,7 +52,7 @@ npm install state-safe
 ## Basic Usage
 
 ```js
-import { guard } from "state-safe"
+import { guard } from "state-safe-x"
 
 const user = {
   name: "Alex",
@@ -72,7 +72,7 @@ guard(user, {
 
 ## Nested Objects
 
-`state-safe` handles deep structures naturally.
+`state-safe-x` handles deep structures naturally.
 
 ```js
 const user = {
@@ -192,7 +192,7 @@ Errors are structured and predictable — no guessing.
 
 ---
 
-## When should you use `state-safe`?
+## When should you use `state-safe-x`?
 
 Use it when you want to:
 
@@ -213,7 +213,7 @@ If you’ve ever written `typeof x === "string"` more than once — this is for 
 * If you want a massive, all-in-one validation framework
 * If runtime validation doesn’t matter for your use case
 
-`state-safe` is intentionally **focused and small**.
+`state-safe-x` is intentionally **focused and small**.
 
 ---
 
@@ -233,7 +233,7 @@ No rush. Stability first.
 
 ---
 
-> **`state-safe` helps you sleep better by making sure your data is actually what you think it is.**
+> **`state-safe-x` helps you sleep better by making sure your data is actually what you think it is.**
 
 ---
 
@@ -241,7 +241,7 @@ No rush. Stability first.
 
 Hi [cinfinit](https://github.com/cinfinit) here 👋
 
-Built **state-safe** after writing one too many `typeof`, `Array.isArray`, and “this *should* be a number” checks scattered across codebases.
+Built **state-safe-x** after writing one too many `typeof`, `Array.isArray`, and “this *should* be a number” checks scattered across codebases.
 
 Wanted something that:
 
@@ -253,7 +253,7 @@ Wanted something that:
 
 So instead of copy-pasting guards everywhere, got it centralized.
 
-That’s all `state-safe` is:
+That’s all `state-safe-x` is:
 
 > a practical tool born out of real-world JavaScript pain.
 
